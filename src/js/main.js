@@ -341,7 +341,7 @@ class HandleData {
             const nutritionFacts = await this.getData("/nutrition/analyze", "all", {
                 method: 'POST',
                 headers: {
-                    'x-api-key': 'IKaNbVtWv0Sh2JaWHcFfSYRUzLBIEWWhUxEROSlG',
+                    'x-api-key': '<YOUR API KEY>',
                     'Content-Type': 'application/json'
                 },
                 body: JSON.stringify({
